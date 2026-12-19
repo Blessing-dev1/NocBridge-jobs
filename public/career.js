@@ -31,7 +31,7 @@
   const params=new URLSearchParams(location.search);
   for(const k of keys){if(params.has(k)&&k!=='source')$(k).value=params.get(k)}
   const filters=()=>Object.fromEntries(keys.map(k=>[k,$(k).value]));
-  function render(){if(!loaded)return;const f=filters(),list=filterJobs(jobs,f,state.profile),pages=Math.max(1,Math.ceil(list.length/size));page=Math.min(page,pages);$('result-count').textContent=list.length.toLocaleString()+' '+(list.length===1?'opportunity':'opportunities');const results=$('job-results'),pg=$('pagination');results.replaceChildren();pg.replaceChildren();
+  function render(){if(!loaded)return;const f=filters(),list=filterJobs(jobs,f,state.profile),pages=Math.max(1,Math.ceil(list.length/size));page=Math.min(page,pages);$('result-count').textContent=list.length.toLocaleString()+' '+(list.length===1?'public catalog match':'public catalog matches')+' · '+jobs.length.toLocaleString()+' total';const results=$('job-results'),pg=$('pagination');results.replaceChildren();pg.replaceChildren();
    if(!list.length){const a=el('a','button secondary','Explore employer websites');a.href='/employers/';results.append(empty(jobs.length?'No matching jobs':'No catalog listings yet',jobs.length?'Try a broader title, skill or location.':'The catalog has not published available listings. You can search the original job boards directly.',a));return}
    for(const j of list.slice((page-1)*size,page*size)){
     const article=el('article','job-card'),top=el('div','job-top'),main=el('div');main.append(el('h3','',j.title),el('p','company',j.company+' · '+j.location));top.append(main);article.append(top);
@@ -40,9 +40,9 @@
    }
    if(pages>1){const prev=btn('Previous','secondary',()=>{page--;render();$('result-count').scrollIntoView({block:'start'})}),next=btn('Next','secondary',()=>{page++;render();$('result-count').scrollIntoView({block:'start'})});prev.disabled=page===1;next.disabled=page===pages;pg.append(prev,el('span','small','Page '+page+' of '+pages),next)}
   }
-  function changed(){page=1;const p=new URLSearchParams();for(const [k,v] of Object.entries(filters()))if(v&&!(k==='sort'&&v==='recent'))p.set(k,v);history.replaceState(null,'',location.pathname+(p.size?'?'+p.toString():''));render()}
+  function changed(){page=1;const p=new URLSearchParams();for(const [k,v] of Object.entries(filters()))if(v&&!(k==='sort'&&v==='nearest'))p.set(k,v);history.replaceState(null,'',location.pathname+(p.size?'?'+p.toString():''));render()}
   for(const k of keys)$(k).addEventListener(k==='q'||k==='location'?'input':'change',changed);
-  $('search').addEventListener('click',changed);$('clear-filters').addEventListener('click',()=>{for(const k of keys)$(k).value=k==='sort'?'recent':'';changed()});
+  $('search').addEventListener('click',changed);$('clear-filters').addEventListener('click',()=>{for(const k of keys)$(k).value=k==='sort'?'nearest':'';changed()});
   json('/jobs.json').then(data=>{if(!Array.isArray(data.jobs))throw Error('Invalid catalogue');jobs=data.jobs.filter(j=>j&&j.title&&j.company&&safeUrl(j.url));const generated=data.generatedAt?new Date(data.generatedAt):null;const age=generated?Date.now()-generated.valueOf():Infinity;
     $('catalog-status').textContent=generated&&Number.isFinite(age)?'Catalog refreshed '+generated.toLocaleString()+(age>48*3600000?' · data may be outdated':''):'Waiting for the first catalog refresh.';
     const notice=$('source-status');for(const s of data.sources||[]){const p=el('p','small');p.append(link(s.name,s.url),document.createTextNode(' — '+(s.state==='fresh'?'Updated':s.state==='stale'?'Last known listings; refresh failed':s.state==='pending'?'Awaiting first refresh':'Temporarily unavailable')+' · '+Number(s.count||0)+' listings'));notice.append(p);const opt=el('option','',s.name);opt.value=s.name;$('source').append(opt)}if(params.has('source'))$('source').value=params.get('source');loaded=true;render()
@@ -61,7 +61,7 @@
    goal.addEventListener('submit',e=>{e.preventDefault();state.goal=Math.max(1,Math.min(100,Number(goal.elements.goal.value)||5));save();renderStats()});filter.addEventListener('change',render);render()
  }
  function initProfile(){const form=$('profile-form');fillForm(form,state.profile);form.addEventListener('submit',e=>{e.preventDefault();state.profile=readForm(form);$('profile-status').textContent=save()?'Profile saved on this device.':'Profile saved for this session only.'});$('export-data').addEventListener('click',()=>{if(confirm('Export your personal profile, drafts and application notes to a JSON file? Keep the file private.'))NB.download(JSON.stringify(state,null,2),'application/json','nocbridge-career-backup.json')});$('clear-data').addEventListener('click',()=>{if(confirm('Permanently remove your saved profile, drafts and application history from this browser?')){state=fresh();try{localStorage.removeItem(KEY)}catch(e){}form.reset();$('profile-status').textContent='Career workspace cleared.'}})}
- root.Career={get state(){return state},save,readForm,fillForm,match,filterJobs,safeUrl,applyStatus,newItem};
+ root.Career={get state(){return state},save,readForm,fillForm,match,filterJobs,safeUrl,applyStatus,newItem,addItem};
  if(typeof document==='undefined')return;
  document.addEventListener('DOMContentLoaded',()=>{showStorageWarning();if($('job-results'))initJobs();if($('employers'))initEmployers();if($('tracker-list'))initTracker();if($('profile-form'))initProfile()})
 })(globalThis);
