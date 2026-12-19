@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "generatedAt": null,
+  "sources": [
+    {
+      "name": "Remotive",
+      "url": "https://remotive.com/remote-jobs",
+      "state": "pending",
+      "lastSuccess": null,
+      "count": 0
+    },
+    {
+      "name": "Remote OK",
+      "url": "https://remoteok.com/",
+      "state": "pending",
+      "lastSuccess": null,
+      "count": 0
+    }
+  ],
+  "jobs": []
+}

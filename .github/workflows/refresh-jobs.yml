@@ -1,0 +1,33 @@
+name: Refresh public job catalog
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 10 * * *'
+  push:
+    paths:
+      - 'scripts/refresh_jobs.py'
+      - 'scripts/employers.json'
+      - '.github/workflows/refresh-jobs.yml'
+permissions:
+  contents: write
+concurrency:
+  group: refresh-career-catalog
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Refresh approved public sources
+        run: python3 scripts/refresh_jobs.py
+      - name: Save updated catalog
+        run: |
+          git config user.name "nocbridge-catalog[bot]"
+          git config user.email "nocbridge-catalog[bot]@users.noreply.github.com"
+          git add public/jobs.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public job catalog"
+            git push
+          fi

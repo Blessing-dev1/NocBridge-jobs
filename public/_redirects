@@ -1,0 +1,14 @@
+/jobs/ /jobs-page.html 200
+/jobs /jobs/ 301
+/employers/ /employers-page.html 200
+/employers /employers/ 301
+/applications/ /applications-page.html 200
+/applications /applications/ 301
+/profile/ /profile-page.html 200
+/profile /profile/ 301
+/resume-builder/ /resume-builder-page.html 200
+/resume-builder /resume-builder/ 301
+/cover-letter/ /cover-letter-page.html 200
+/cover-letter /cover-letter/ 301
+/privacy/ /privacy-page.html 200
+/privacy /privacy/ 301

@@ -1,0 +1,13 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),{TextEncoder}=require('node:util');
+const context=vm.createContext({console,TextEncoder,Uint8Array,DataView,Date,URL,localStorage:{getItem:()=>null,setItem:()=>{}}});
+for(const file of ['career.js','core.js','career-docs.js'])vm.runInContext(fs.readFileSync(path.join(__dirname,'../public',file),'utf8'),context);
+const {Career,CareerDocs}=context,job={id:'fixture',title:'Data Analyst',company:'Test only',skills:['Python','SQL'],location:'Worldwide',remote:true,category:'Technology',source:'Remotive',posted:'2025-01-01'};
+assert.equal(Career.filterJobs([job],{q:'data SQL',location:'remote',category:'Technology'},{}).length,1);
+assert.equal(Career.filterJobs([job],{q:'nurse'},{}).length,0);
+assert.equal(Career.match(job,{skills:'SQL, Python, SQL'}).length,2);
+assert.equal(Career.safeUrl('javascript:alert(1)'),'');
+const item=Career.newItem(job,'Saved');assert.equal(item.appliedAt,null);Career.applyStatus(item,'Applied');assert.ok(item.appliedAt);assert.equal(item.status,'Applied');
+const blocks=CareerDocs.blocks('resume',{name:'Fixture',summary:'This is a test.',skills:'A & B'});assert.ok(blocks.some(x=>x.text==='Skills'));
+const docx=CareerDocs.wordBytes(blocks);assert.equal(Buffer.from(docx).readUInt32LE(0),0x04034b50);
+if(process.env.DOCX_TEST_PATH)fs.writeFileSync(process.env.DOCX_TEST_PATH,docx);
+console.log('Career filters, matching, tracker transitions and document ZIP passed.');

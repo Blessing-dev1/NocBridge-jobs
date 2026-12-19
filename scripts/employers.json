@@ -1,0 +1,249 @@
+{
+  "employers": [
+    {
+      "name": "Stripe",
+      "ats": "greenhouse",
+      "token": "stripe",
+      "career_url": "https://boards.greenhouse.io/stripe",
+      "publish": false
+    },
+    {
+      "name": "Coinbase",
+      "ats": "greenhouse",
+      "token": "coinbase",
+      "career_url": "https://boards.greenhouse.io/coinbase",
+      "publish": false
+    },
+    {
+      "name": "Databricks",
+      "ats": "greenhouse",
+      "token": "databricks",
+      "career_url": "https://boards.greenhouse.io/databricks",
+      "publish": false
+    },
+    {
+      "name": "Robinhood",
+      "ats": "greenhouse",
+      "token": "robinhood",
+      "career_url": "https://boards.greenhouse.io/robinhood",
+      "publish": false
+    },
+    {
+      "name": "Airbnb",
+      "ats": "greenhouse",
+      "token": "airbnb",
+      "career_url": "https://boards.greenhouse.io/airbnb",
+      "publish": false
+    },
+    {
+      "name": "Pinterest",
+      "ats": "greenhouse",
+      "token": "pinterest",
+      "career_url": "https://boards.greenhouse.io/pinterest",
+      "publish": false
+    },
+    {
+      "name": "Lyft",
+      "ats": "greenhouse",
+      "token": "lyft",
+      "career_url": "https://boards.greenhouse.io/lyft",
+      "publish": false
+    },
+    {
+      "name": "Affirm",
+      "ats": "greenhouse",
+      "token": "affirm",
+      "career_url": "https://boards.greenhouse.io/affirm",
+      "publish": false
+    },
+    {
+      "name": "MongoDB",
+      "ats": "greenhouse",
+      "token": "mongodb",
+      "career_url": "https://boards.greenhouse.io/mongodb",
+      "publish": false
+    },
+    {
+      "name": "Okta",
+      "ats": "greenhouse",
+      "token": "okta",
+      "career_url": "https://boards.greenhouse.io/okta",
+      "publish": false
+    },
+    {
+      "name": "Instacart",
+      "ats": "greenhouse",
+      "token": "instacart",
+      "career_url": "https://boards.greenhouse.io/instacart",
+      "publish": false
+    },
+    {
+      "name": "Brex",
+      "ats": "greenhouse",
+      "token": "brex",
+      "career_url": "https://boards.greenhouse.io/brex",
+      "publish": false
+    },
+    {
+      "name": "Scale AI",
+      "ats": "greenhouse",
+      "token": "scaleai",
+      "career_url": "https://boards.greenhouse.io/scaleai",
+      "publish": false
+    },
+    {
+      "name": "Discord",
+      "ats": "greenhouse",
+      "token": "discord",
+      "career_url": "https://boards.greenhouse.io/discord",
+      "publish": false
+    },
+    {
+      "name": "Figma",
+      "ats": "greenhouse",
+      "token": "figma",
+      "career_url": "https://boards.greenhouse.io/figma",
+      "publish": false
+    },
+    {
+      "name": "Reddit",
+      "ats": "greenhouse",
+      "token": "reddit",
+      "career_url": "https://boards.greenhouse.io/reddit",
+      "publish": false
+    },
+    {
+      "name": "GitLab",
+      "ats": "greenhouse",
+      "token": "gitlab",
+      "career_url": "https://boards.greenhouse.io/gitlab",
+      "publish": false
+    },
+    {
+      "name": "Twilio",
+      "ats": "greenhouse",
+      "token": "twilio",
+      "career_url": "https://boards.greenhouse.io/twilio",
+      "publish": false
+    },
+    {
+      "name": "Cloudflare",
+      "ats": "greenhouse",
+      "token": "cloudflare",
+      "career_url": "https://boards.greenhouse.io/cloudflare",
+      "publish": false
+    },
+    {
+      "name": "Datadog",
+      "ats": "greenhouse",
+      "token": "datadog",
+      "career_url": "https://boards.greenhouse.io/datadog",
+      "publish": false
+    },
+    {
+      "name": "Samsara",
+      "ats": "greenhouse",
+      "token": "samsara",
+      "career_url": "https://boards.greenhouse.io/samsara",
+      "publish": false
+    },
+    {
+      "name": "Flexport",
+      "ats": "greenhouse",
+      "token": "flexport",
+      "career_url": "https://boards.greenhouse.io/flexport",
+      "publish": false
+    },
+    {
+      "name": "Gusto",
+      "ats": "greenhouse",
+      "token": "gusto",
+      "career_url": "https://boards.greenhouse.io/gusto",
+      "publish": false
+    },
+    {
+      "name": "Asana",
+      "ats": "greenhouse",
+      "token": "asana",
+      "career_url": "https://boards.greenhouse.io/asana",
+      "publish": false
+    },
+    {
+      "name": "Palantir",
+      "ats": "lever",
+      "token": "palantir",
+      "career_url": "https://jobs.lever.co/palantir",
+      "publish": false
+    },
+    {
+      "name": "Plaid",
+      "ats": "lever",
+      "token": "plaid",
+      "career_url": "https://jobs.lever.co/plaid",
+      "publish": false
+    },
+    {
+      "name": "Ramp",
+      "ats": "ashby",
+      "token": "ramp",
+      "career_url": "https://jobs.ashbyhq.com/ramp",
+      "publish": false
+    },
+    {
+      "name": "Notion",
+      "ats": "ashby",
+      "token": "notion",
+      "career_url": "https://jobs.ashbyhq.com/notion",
+      "publish": false
+    },
+    {
+      "name": "Linear",
+      "ats": "ashby",
+      "token": "linear",
+      "career_url": "https://jobs.ashbyhq.com/linear",
+      "publish": false
+    },
+    {
+      "name": "Vercel",
+      "ats": "ashby",
+      "token": "vercel",
+      "career_url": "https://jobs.ashbyhq.com/vercel",
+      "publish": false
+    },
+    {
+      "name": "OpenAI",
+      "ats": "ashby",
+      "token": "openai",
+      "career_url": "https://jobs.ashbyhq.com/openai",
+      "publish": false
+    },
+    {
+      "name": "ClickHouse",
+      "ats": "ashby",
+      "token": "clickhouse",
+      "career_url": "https://jobs.ashbyhq.com/clickhouse",
+      "publish": false
+    },
+    {
+      "name": "Mercury",
+      "ats": "ashby",
+      "token": "mercury",
+      "career_url": "https://jobs.ashbyhq.com/mercury",
+      "publish": false
+    },
+    {
+      "name": "Deel",
+      "ats": "ashby",
+      "token": "deel",
+      "career_url": "https://jobs.ashbyhq.com/deel",
+      "publish": false
+    },
+    {
+      "name": "Hex",
+      "ats": "ashby",
+      "token": "hex",
+      "career_url": "https://jobs.ashbyhq.com/hex",
+      "publish": false
+    }
+  ]
+}

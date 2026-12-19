@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Stripe",
+    "url": "https://boards.greenhouse.io/stripe",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Coinbase",
+    "url": "https://boards.greenhouse.io/coinbase",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Databricks",
+    "url": "https://boards.greenhouse.io/databricks",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Robinhood",
+    "url": "https://boards.greenhouse.io/robinhood",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Airbnb",
+    "url": "https://boards.greenhouse.io/airbnb",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Pinterest",
+    "url": "https://boards.greenhouse.io/pinterest",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Lyft",
+    "url": "https://boards.greenhouse.io/lyft",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Affirm",
+    "url": "https://boards.greenhouse.io/affirm",
+    "source": "greenhouse"
+  },
+  {
+    "name": "MongoDB",
+    "url": "https://boards.greenhouse.io/mongodb",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Okta",
+    "url": "https://boards.greenhouse.io/okta",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Instacart",
+    "url": "https://boards.greenhouse.io/instacart",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Brex",
+    "url": "https://boards.greenhouse.io/brex",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Scale AI",
+    "url": "https://boards.greenhouse.io/scaleai",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Discord",
+    "url": "https://boards.greenhouse.io/discord",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Figma",
+    "url": "https://boards.greenhouse.io/figma",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Reddit",
+    "url": "https://boards.greenhouse.io/reddit",
+    "source": "greenhouse"
+  },
+  {
+    "name": "GitLab",
+    "url": "https://boards.greenhouse.io/gitlab",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Twilio",
+    "url": "https://boards.greenhouse.io/twilio",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Cloudflare",
+    "url": "https://boards.greenhouse.io/cloudflare",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Datadog",
+    "url": "https://boards.greenhouse.io/datadog",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Samsara",
+    "url": "https://boards.greenhouse.io/samsara",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Flexport",
+    "url": "https://boards.greenhouse.io/flexport",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Gusto",
+    "url": "https://boards.greenhouse.io/gusto",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Asana",
+    "url": "https://boards.greenhouse.io/asana",
+    "source": "greenhouse"
+  },
+  {
+    "name": "Palantir",
+    "url": "https://jobs.lever.co/palantir",
+    "source": "lever"
+  },
+  {
+    "name": "Plaid",
+    "url": "https://jobs.lever.co/plaid",
+    "source": "lever"
+  },
+  {
+    "name": "Ramp",
+    "url": "https://jobs.ashbyhq.com/ramp",
+    "source": "ashby"
+  },
+  {
+    "name": "Notion",
+    "url": "https://jobs.ashbyhq.com/notion",
+    "source": "ashby"
+  },
+  {
+    "name": "Linear",
+    "url": "https://jobs.ashbyhq.com/linear",
+    "source": "ashby"
+  },
+  {
+    "name": "Vercel",
+    "url": "https://jobs.ashbyhq.com/vercel",
+    "source": "ashby"
+  },
+  {
+    "name": "OpenAI",
+    "url": "https://jobs.ashbyhq.com/openai",
+    "source": "ashby"
+  },
+  {
+    "name": "ClickHouse",
+    "url": "https://jobs.ashbyhq.com/clickhouse",
+    "source": "ashby"
+  },
+  {
+    "name": "Mercury",
+    "url": "https://jobs.ashbyhq.com/mercury",
+    "source": "ashby"
+  },
+  {
+    "name": "Deel",
+    "url": "https://jobs.ashbyhq.com/deel",
+    "source": "ashby"
+  },
+  {
+    "name": "Hex",
+    "url": "https://jobs.ashbyhq.com/hex",
+    "source": "ashby"
+  }
+]
